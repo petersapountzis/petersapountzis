@@ -1,5 +1,5 @@
-# Heyo, I'm Peter
+# Peter Sapountzis
 
-Most of the code I write belongs to my employer and isn’t in the public domain.
+I write software for a living and occasionally for fun.
 
-I occasionally share personal projects and experiments here.
+Most of the former is private. Some of the latter is here.
